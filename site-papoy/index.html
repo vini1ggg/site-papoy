@@ -1,76 +1,517 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Papoy</title>  
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+
+    <title>Papoy | RoboCup</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+   <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-    <body>
-        <header>
-            <nav>
+
+<body>
+
+  
+    <header>
+        <nav>
             <div class="logo">
-                <img src="images/logoPapoy.png" alt="logo da startup">
+                <a href="#home">
+                    <img src="images/logoPapoy.png" alt="Logo do robô Papoy">
+                </a>
                 <span>PAPOY</span>
             </div>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#apresentacao">Apresentação</a></li>
-                        <li><a href="#arma">Arma</a></li>
-                        <li><a href="#galeria">Galeria</a></li>
-                        <li><a href="#sobre">Sobre Nós</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-            </nav>
-        </header>
-   <main id="home" class="container">
-        <h1 class="main-title">PAPOY</h1>
-    
-    <div class="content-wrapper">
-        <div class="image-box">
-            <img src="images/photo-1768323102304-a06c1cdec8b8.jpg" alt="Robô Papoy Home">
-        </div>
-        
-        <div class="text-box">
-            <p>
-                Papoy — um robô compacto, ágil e funcional, projetado com foco em estratégia e eficiência. 
-                Inspirado no visual dos minions, ele combina tecnologia e personalidade, 
-                representando o espírito inovador e colaborativo da equipe.
-            </p>
-        </div>
-    </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#apresentacao">Apresentação</a></li>
+                <li><a href="#arma">Arma</a></li>
+                <li><a href="#hardware">Hardware</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#videos">Vídeos</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#socio">Seja Nosso Sócio</a></li>
+            </ul>
+        </nav>
 
+    </header>
+    <main>
+
+    
+        <section id="home" class="container home-section">
+            <h1 class="main-title">PAPOY</h1>
+            <div class="content-wrapper">
+                <div class="image-box">
+                    <img
+                        src="images/photo-1768323102304-a06c1cdec8b8.jpg"
+                        alt="Robô Papoy"
+                    >
+                </div>
+
+                <div class="text-box">
+                    <p>
+                        Papoy é um robô compacto, ágil e funcional, desenvolvido
+                        pela nossa equipe para participar do desafio da RoboCup.
+                        O projeto nasceu da união entre programação, eletrônica,
+                        criatividade e trabalho em equipe.
+                    </p>
+                    <a href="#apresentacao" class="button">
+                        CONHEÇA O PROJETO
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="apresentacao" class="container">
+            <h1 class="main-title">Apresentação</h1>
+            <div class="content-wrapper">
+                <div class="image-box">
+                    <img
+                        src="images/photo-1767716134818-25a2a91a5289.jpg"
+                        alt="Construção do robô Papoy"
+                    >
+                </div>
+                <div class="text-box">
+                    <p>
+                        Um robô criado para uma competição entre estudantes da faculdade FIAP, onde o nosso objetivo
+                        é vencer a famosa competição chamada "NEXT".
+                    </p>
+                    <p>
+                        Durante o processo de montagem, cada etapa trouxe um novo desafio.
+                        A estrutura foi tomando forma, os componentes foram
+                        conectados e os primeiros testes começaram a transformar
+                        o projeto em algo real.
+                    </p>
+                    <p>
+                        Inspirado no universo dos Minions, o PAPOY recebeu um
+                        visual descontraído, mas sua construção envolve
+                        conceitos de programação, eletrônica, mecânica e
+                        automação.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+    
+        <section id="arma" class="container section-arma">
+            <h1 class="main-title">Sistema de Armamento</h1>
+            <div class="content-wrapper">
+                <div class="text-box">
+
+                    <p>
+                        O sistema de armamento do PAPOY foi desenvolvido para
+                        realizar movimentos laterais durante a competição.
+                        O mecanismo está integrado à estrutura do robô e é
+                        acionado de acordo com o sensor integrado no robô pela equipe.
+                    </p>
+                    <p>
+                        O sistema utiliza sensores e motores para controlar
+                        o movimento dos componentes. Quando o mecanismo é
+                        ativado, as estruturas laterais realizam um movimento
+                        de extensão e retração.
+                    </p>
+                    <p>
+                        Para a construção do mecanismo, foram utilizadas
+                        esferas de isopor com alfinetes presas a palitos
+                        de madeira. O movimento é realizado de acordo com
+                        o acionamento programado dos componentes.
+                    </p>
+                </div>
+                <!-- Foto gerada por IA pois ainda não temos o sistema de armamento pronto -->
+                <div class="image-box">
+
+                    <img
+                        src="images/photo-1768400730810-5c4398d58ae7.jpg"
+                        alt="Sistema de armamento do robô Papoy"
+                    >
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="hardware" class="container hardware-section">
+
+            <h1 class="main-title">Hardware</h1>
+            <div class="hardware-wrapper">
+                <article class="hardware-card">
+                    <h2>Microcontrolador</h2>
+                    <p>
+                        Responsável por processar os comandos programados
+                        e controlar os componentes eletrônicos do PAPOY.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Motores</h2>
+                    <p>
+                        Utilizados para movimentar o robô e realizar os
+                        movimentos necessários durante os testes e a
+                        competição.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Sensores</h2>
+
+                    <p>
+                        Auxiliam o PAPOY na identificação das condições
+                        necessárias para executar determinadas ações.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+
+                    <h2>Bateria</h2>
+
+                    <p>
+                        Fornece a energia necessária para alimentar o
+                        sistema eletrônico e os motores do robô.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Estrutura</h2>
+                    <p>
+                        A estrutura física reúne os componentes e oferece
+                        sustentação para o funcionamento do PAPOY.
+                    </p>
+
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Comunicação</h2>
+                    <p>
+                        Sistema responsável por permitir que os comandos
+                        sejam enviados ao robô durante os testes.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="container galeria-section">
+
+            <h1 class="main-title">Galeria</h1>
+
+            <div class="grid-galeria">
+
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem 1.jpeg"
+                        alt="Imagem 1 do robô Papoy"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/photo-1767955006100-cf73d990599f.jpg"
+                        alt="Imagem 2 do robô Papoy"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/photo-1768400730812-039f5971185d.jpg"
+                        alt="Imagem 3 do robô Papoy"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/photo-1768323102310-965beb4849ba.jpg"
+                        alt="Imagem 4 do robô Papoy"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/robo-05.jpg"
+                        alt="Imagem 5 do robô Papoy"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/robo-06.jpg"
+                        alt="Imagem 6 do robô Papoy"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <section id="videos" class="container videos-section">
+            <h1 class="main-title">Vídeos</h1>
+            <div class="videos-wrapper">
+                <article class="video-box">
+                    <div class="video">
+                        <iframe
+                            src="https://www.youtube.com/embed/SEU_VIDEO_1"
+                            title="Construção do robô Papoy"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+                    <h2>Construção do PAPOY</h2>
+                    <p>
+                        Registro de uma das etapas de construção e montagem
+                        do nosso robô.
+                    </p>
+                </article>
+                <article class="video-box">
+                    <div class="video">
+                        <iframe
+                            src="https://www.youtube.com/embed/SEU_VIDEO_2"
+                            title="Papoy em movimento"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h2>PAPOY em movimento</h2>
+                    <p>
+                        Teste do robô sendo controlado remotamente pela
+                        equipe através do celular.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+  
+        <section id="sobre" class="container sobre-section">
+            <h1 class="main-title">Sobre Nós</h1>
+            <div class="team-wrapper">
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/murilo.jpeg"
+                            alt="Integrante da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Murilo Oliveira Alvarenga</h2>
+                    <p>Programação</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/equipe-02.jpg"
+                            alt="Integrante da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Pietro Suchenski</h2>
+                    <p>Hardware</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/vinicius.jpg"
+                            alt="Integrante da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Vinicius Shuo Yan Hung</h2>
+                    <p>Desenvolvimento</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/equipe-04.jpg"
+                            alt="Integrante da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Lucca Roswell Araujo Duarte</h2>
+                    <p>Design</p>
+                </article>
+            </div>
+        </section>
     </main>
 
-    <section id="arma" class="container section-arma">
-
-    <h1 class="main-title">Sistema de Armamento</h1>
-    
+    <!-- inicio da seção quem somos -->
+<section id="quem-somos" class="container extra-section">
+    <h1 class="main-title">Quem Somos</h1>
     <div class="content-wrapper">
+        <div class="image-box">
+            <img
+                src="images/robo-desenvolvimento.jpg"
+                alt="Desenvolvimento do robô Papoy"
+            >
+        </div>
         <div class="text-box">
             <p>
-                Armas que saem das laterais do robô com a ativação dos sensores, 
-                esferas de isopor com alfinetes presas a palitos de madeira 
-                que se contraem e retraem de acordo com o tempo do sensor.
+                Somos uma equipe de estudantes que acredita que tecnologia,
+                criatividade e diversão podem caminhar juntas. O PAPOY nasceu
+                dessa ideia: criar um robô que proporcione interação e torne
+                o ato de jogar uma experiência prazerosa.
+            </p>
+            <p>
+                Durante seu desenvolvimento, reunimos conhecimentos de
+                programação, hardware, desenvolvimento web, marketing,
+                estatística e negócios para transformar uma ideia em um
+                projeto completo.
+            </p>
+            <p>
+                O PAPOY foi pensado para permitir diferentes experiências
+                e jogos, estimulando a criatividade e a interação do usuário.
+                A tecnologia utilizada no projeto também permite que novas
+                funcionalidades sejam desenvolvidas no futuro.
             </p>
         </div>
+    </div>
 
-        <div class="image-box">
-            <img src="images/photo-1768400730810-5c4398d58ae7.jpg" alt="Sistema de Armamento">
+    <div class="sub-title">
+        <span>NOSSOS DIFERENCIAIS</span>
+        <h2>
+            Tecnologia feita para interagir.
+        </h2>
+    </div>
+    <div class="diferenciais-wrapper">
+        <article class="diferencial-card">
+            <h3>Interação</h3>
+            <p>
+                O PAPOY foi desenvolvido pensando em uma experiência
+                simples e divertida para o usuário.
+            </p>
+        </article>
+        <article class="diferencial-card">
+            <h3>Criatividade</h3>
+            <p>
+                A plataforma permite explorar diferentes jogos,
+                experiências e formas de interação.
+            </p>
+        </article>
+
+        <article class="diferencial-card">
+            <h3>Aprendizado</h3>
+            <p>
+                O projeto permite incorporar novos comportamentos
+                e experiências conforme sua evolução.
+            </p>
+        </article>
+
+        <article class="diferencial-card">
+            <h3>Tecnologia</h3>
+            <p>
+                Programação, eletrônica, mecânica e comunicação
+                trabalham juntas dentro do PAPOY.
+            </p>
+        </article>
+    </div>
+
+    <div class="development">
+        <div class="development-text">
+            <span>DESENVOLVIMENTO</span>
+            <h2>
+                Da ideia para o mundo real.
+            </h2>
+            <p>
+                Cada etapa do PAPOY envolve diferentes disciplinas.
+                A programação controla seu funcionamento, o hardware
+                dá vida ao projeto e o desenvolvimento web apresenta
+                nossa solução ao público.
+            </p>
+            <p>
+                Além da parte tecnológica, utilizamos conceitos de
+                marketing para entender nosso público e estratégias
+                de negócios e estatística para analisar oportunidades
+                e projetar o potencial do projeto.
+            </p>
+        </div>
+        <div class="development-images">
+            <img
+                src="images/robo-03.jpg"
+                alt="Componente do robô Papoy"
+            >
+            <img
+                src="images/robo-04.jpg"
+                alt="Montagem do robô Papoy"
+            >
         </div>
     </div>
-    </section>
-<section id="galeria"  class="container galeria-section">
-    <h1 class="main-title">Galeria</h1>
-    
-    <div class="grid-galeria">
-        <div class="item-galeria"><img src="images/photo-1767716134818-25a2a91a5289.jpg" alt="foto 1 da galeria"></div>
-        <div class="item-galeria"><img src="images/photo-1767955006100-cf73d990599f.jpg" alt="foto 2 da galeria"></div>
-        <div class="item-galeria"><img src="images/photo-1768400730812-039f5971185d.jpg" alt="foto 3 da galeria"></div>
-        <div class="item-galeria"><img src="images/photo-1768323102310-965beb4849ba.jpg" alt="foto 4 da galeria"></div>
-    </div>
-</section>
 
-    </body>
+    <div class="communication">
+        <div class="sub-title">
+            <span>COMUNICAÇÃO</span>
+            <h2>
+                Estamos sempre conectados.
+            </h2>
+        </div>
+        <div class="communication-wrapper">
+            <article>
+                <h3>Clientes</h3>
+                <p>
+                    Informações, novidades e suporte para quem
+                    utiliza e acompanha o PAPOY.
+                </p>
+            </article>
+            <article>
+                <h3>Distribuidores</h3>
+                <p>
+                    Comunicação para possíveis parceiros comerciais
+                    e expansão do projeto.
+                </p>
+            </article>
+            <article>
+                <h3>Assistência Técnica</h3>
+                <p>
+                    Suporte e informações relacionadas ao funcionamento
+                    e manutenção do robô.
+                </p>
+            </article>
+            <article>
+                <h3>Imprensa</h3>
+                <p>
+                    Informações sobre inovação, tecnologia e o
+                    desenvolvimento do PAPOY.
+                </p>
+            </article>
+        </div>
+    </div>
+<!-- </section> fim da seção quem somos  -->
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img
+                    src="images/logoPapoy.png"
+                    alt="Logo do PAPOY"
+                >
+                <div>
+                    <h2>PAPOY</h2>
+                    <p>RoboCup • FIAP</p>
+                </div>
+            </div>
+
+        <div class="social">
+    <a href="#" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+    </a>
+    <a href="#" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+        <span>GitHub</span>
+    </a>
+    <a href="#" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+        <span>YouTube</span>
+    </a>
+</div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 PAPOY — Projeto desenvolvido para a RoboCup.
+            </p>
+        </div>
+    </footer>
+
+</body>
 </html>
