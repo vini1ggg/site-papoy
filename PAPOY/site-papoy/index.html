@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Papoy | RoboCup</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+   <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+  
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#home">
+                    <img src="images/logoPapoy.png" alt="Logo do robô Papoy">
+                </a>
+                <span>PAPOY</span>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#apresentacao">Apresentação</a></li>
+                <li><a href="#arma">Arma</a></li>
+                <li><a href="#hardware">Hardware</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#videos">Vídeos</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+
+    
+        <section id="home" class="container home-section">
+            <h1 class="main-title">PAPOY</h1>
+            <div class="content-wrapper">
+                <div class="image-box">
+                    <img
+                        src="images/imagem robo 04.jpeg"
+                        alt="Robô Papoy"
+                    >
+                </div>
+
+                <div class="text-box">
+                    <p>
+                        O Papoy é um robô desenvolvido pela nossa equipe como parte do projeto para a RoboCup. Sua construção envolve programação,
+                        eletrônica e modelagem, com componentes projetados e integrados pela própria equipe. Ao longo do desenvolvimento, trabalhamos
+                        na montagem da estrutura, na implementação dos sensores e na programação dos seus movimentos e funções, buscando criar uma solução
+                        funcional e adequada aos desafios da competição. O projeto também representa a aplicação prática dos conhecimentos adquiridos
+                         durante o curso e o trabalho conjunto entre os integrantes da equipe.
+                    </p>
+                    <a href="#apresentacao" class="button">
+                        CONHEÇA O PROJETO
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="apresentacao" class="container">
+            <h1 class="main-title">Apresentação</h1>
+            <div class="content-wrapper">
+                <div class="image-box">
+                    <img
+                        src="images/imagem 1.jpeg"
+                        alt="Construção do robô Papoy"
+                    >
+                </div>
+                <div class="text-box">
+                    <p>
+                        Um robô criado para uma competição entre estudantes da faculdade FIAP, onde o nosso objetivo
+                        é vencer a famosa competição chamada "NEXT".
+                    </p>
+                    <p>
+                        Durante o processo de montagem, cada etapa trouxe um novo desafio.
+                        A estrutura foi tomando forma, os componentes foram
+                        conectados e os primeiros testes começaram a transformar
+                        o projeto em algo real.
+                    </p>
+                    <p>
+                        Inspirado no universo dos Minions, o PAPOY recebeu um
+                        visual descontraído, mas sua construção envolve
+                        conceitos de programação, eletrônica, mecânica e
+                        automação.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+    
+        <section id="arma" class="container section-arma">
+            <h1 class="main-title">Sistema de Armamento</h1>
+            <div class="content-wrapper">
+                <div class="text-box">
+
+                    <p>
+                        O sistema de armamento do PAPOY foi desenvolvido para
+                        realizar movimentos laterais durante a competição.
+                        O mecanismo está integrado à estrutura do robô e é
+                        acionado de acordo com o sensor integrado no robô pela equipe.
+                    </p>
+                    <p>
+                        O sistema utiliza sensores e motores para controlar
+                        o movimento dos componentes. Quando o mecanismo é
+                        ativado, as estruturas laterais realizam um movimento
+                        de extensão e retração.
+                    </p>
+                    <p>
+                        Para a construção do mecanismo, foram utilizadas
+                        esferas de isopor com alfinetes presas a palitos
+                        de madeira. O movimento é realizado de acordo com
+                        o acionamento programado dos componentes.
+                    </p>
+                </div>
+                
+                <div class="image-box">
+
+                    <img
+                        src="images/arma papoy.jpg"
+                        alt="Sistema de armamento do robô Papoy"
+                    >
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="hardware" class="container hardware-section">
+
+            <h1 class="main-title">Hardware</h1>
+            <div class="hardware-wrapper">
+                <article class="hardware-card">
+                    <h2>Microcontrolador - Arduino MEGA 2560</h2>
+                    <p>
+                        É o cérebro do PAPOY. O Arduino MEGA 2560 recebe os comandos do piloto e controla 
+                        os componentes eletrônicos responsáveis pela movimentação e pelas ações do robô.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Motores DC com rodas</h2>
+                    <p>
+                        Responsáveis pela movimentação do PAPOY. Os motores DC com redutor permitem que o robô avance,
+                         recue e realize manobras durante a competição, sendo controlados por um shield baseado no L293.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Sensor de contato</h2>
+
+                    <p>
+                        O PAPOY utiliza uma chave de fim de curso como sensor de contato. 
+                        Ela permite detectar o acionamento físico de partes do robô e enviar essa informação ao sistema de controle.
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+
+                    <h2>Baterias recarregáveis 18650</h2>
+
+                    <p>
+                        O PAPOY utiliza baterias recarregáveis 18650 para fornecer a energia necessária aos seus
+                         componentes eletrônicos e motores, permitindo seu funcionamento durante os testes e a competição.
+
+                    </p>
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Chassi de MDF</h2>
+                    <p>
+                        A estrutura do PAPOY é construída em MDF e serve como base para a montagem do robô, 
+                        sustentando e organizando os motores, baterias, Arduino, componentes eletrônicos e o sistema de arma.
+                    </p>
+
+                </article>
+
+                <article class="hardware-card">
+                    <h2>Módulo Bluetooth HC-05</h2>
+                    <p>
+                        O PAPOY é controlado pelo celular através do módulo Bluetooth HC-06. 
+                        Os comandos enviados pelo piloto são recebidos pelo Arduino MEGA 2560,
+                         que controla os movimentos e as ações do robô.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="container galeria-section">
+
+            <h1 class="main-title">Galeria</h1>
+
+            <div class="grid-galeria">
+
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem 1.jpeg"
+                        alt="Montagem dos motores e Arduino na base do robô PAPOY"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem robo 02.jpeg"
+                        alt="Montagem e conexão dos componentes eletrônicos do robô PAPOY"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem robo 03.jpeg"
+                        alt="Instalação do suporte de baterias na estrutura do robô PAPOY"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem robo 04.jpeg"
+                        alt="Estrutura do robô PAPOY durante o processo de montagem"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/imagem 05.jpeg"
+                        alt="Organização da fiação e alimentação elétrica do robô PAPOY"
+                    >
+                </div>
+                <div class="item-galeria">
+                    <img
+                        src="images/imsgrm 06.jpeg"
+                        alt="Base de MDF utilizada na construção do robô PAPOY"
+                    >
+                </div>
+            </div>
+        </section>
+
+        <section id="videos" class="container videos-section">
+            <h1 class="main-title">Vídeos</h1>
+            <div class="videos-wrapper">
+                <article class="video-box">
+                    <div class="video">
+                      <iframe width="560" height="315"
+                            src="https://youtube.com/embed/w0OFq1vvPHs?feature=share"
+                            title="YouTube video player"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                    </iframe>
+
+                    </div>
+                    <h2>Construção do PAPOY</h2>
+                    <p>
+                        Registro de uma das etapas de construção e montagem
+                        do nosso robô.
+                    </p>
+                </article>
+                <article class="video-box">
+                    <div class="video">
+                        <iframe
+                            src="https://www.youtube.com/embed/OvNfyBNg2mk?feature=share"
+                            title="Papoy em movimento"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <h2>PAPOY em movimento</h2>
+                    <p>
+                        Teste do robô sendo controlado remotamente pela
+                        equipe através do celular.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+
+  
+        <section id="sobre" class="container sobre-section">
+            <h1 class="main-title">Sobre Nós</h1>
+            <div class="team-wrapper">
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/murilo.jpeg"
+                            alt="Integrante Murilo da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Murilo Oliveira Alvarenga</h2>
+                    <p>Programação</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/pietro.jpeg"
+                            alt="Integrante Pietro da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Pietro Suchenski</h2>
+                    <p>Hardware</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/vinicius.jpg"
+                            alt="Integrante Vinicius da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Vinicius Shuo Yan Hung</h2>
+                    <p>Desenvolvimento</p>
+                </article>
+
+                <article class="member">
+                    <div class="member-image">
+                        <img
+                            src="images/lucca.jpeg"
+                            alt="Integrante Lucca da equipe Papoy"
+                        >
+                    </div>
+                    <h2>Lucca Roswell Araujo Duarte</h2>
+                    <p>Design</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img
+                    src="images/logoPapoy.png"
+                    alt="Logo do PAPOY"
+                >
+                <div>
+                    <h2>PAPOY</h2>
+                    <p>RoboCup • FIAP</p>
+                </div>
+            </div>
+
+        <div class="social">
+    <a href="#" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+        <span>Instagram</span>
+    </a>
+    <a href="#" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+        <span>GitHub</span>
+    </a>
+    <a href="#" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+        <span>YouTube</span>
+    </a>
+</div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 PAPOY — Projeto desenvolvido para a RoboCup.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
